@@ -6,5 +6,5 @@
 - [Code Convention](https://github.com/depromeet/street-drop-iOS/wiki/Code-Convention)
 
 # ✍🏻 Study
-- 네트워크
-   - []()
+- 네트워크 Endpoint 분석, Moya 네트워크 레이어 분석, Moya 네트워크 레이어 구현
+   - [중규](https://github.com/depromeet/street-drop-iOS/wiki/%EC%A4%91%EA%B7%9C)-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-Endpoint-%EB%B6%84%EC%84%9D,-Moya-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%A0%88%EC%9D%B4%EC%96%B4-%EB%B6%84%EC%84%9D,-Moya-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B5%AC%ED%98%84)
