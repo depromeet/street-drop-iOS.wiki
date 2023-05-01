@@ -88,7 +88,7 @@
 
 # Moya 네트워크 레이어 분석
 
-![스크린샷 2023-05-01 오후 3.02.14.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c7e4bafd-4962-4386-a05c-dcc31514ddcc/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-05-01_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_3.02.14.png)
+![](https://user-images.githubusercontent.com/60916423/235416302-ed6758a5-4baf-42bd-8d16-286b911a3c11.png)
 
 # Moya 네트워크 레이어 구현
 
