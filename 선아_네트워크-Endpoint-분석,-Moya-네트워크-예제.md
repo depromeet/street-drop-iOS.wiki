@@ -12,6 +12,8 @@
 <br>
 
 ## URLSession을 이용할 때 Endpoint 요소
+- `baseURL` + `path` + `queryParameters` => `URL` 만들고
+- 이 `URL`에 `httpBody`, `httpMethod`, `header`를 사용해 => `URLRequest`를 만들어서 요청
 
 ```swift
 // Endpoint 구현: Requestable, Responsable의 성격을 가지고 있는 클래스
@@ -56,8 +58,6 @@ class Endpoint<R>: RequesteResponsable {
      
     account=swift%40swift.com&passwd=1234&grant_type=password           // (3) 바디
     ```
-- `baseURL` + `path` + `queryParameters` => `URL` 만들고
-- 이 `URL`에 `httpBody`, `httpMethod`, `header`를 사용해 => `URLRequest`를 만들어서 요청
 
 ---
 <br>
