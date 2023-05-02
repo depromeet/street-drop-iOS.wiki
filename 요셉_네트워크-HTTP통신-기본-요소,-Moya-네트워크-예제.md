@@ -38,11 +38,13 @@
 - 클라이언트에 의해 기본 URL뒤에 덧붙여서 추가적인 정보를 서버측에 전달하는것. 클라이언트가 어떤 특정 리소스에 접근하고 싶어하는지 정보를 담음
 - 정해진 엔드포인트 주소 이후에 ?를 쓰는것으로 쿼리스트링이 시작함, parameter=value(=로 Key와 Value 구분)로 필요한 파라미터의 값을 적음 (파라미터가 여러개일 경우 &를 붙여 여러개의 파라미터를 넘길 수 있음)
 
+---
+
 ## Moya
 
 - Alamofire를 한번 더 추상화해서, 네트워크 계층을 템플릿화하여 재사용성, 가독성을 높여 개발자는 오로지 Response와 Request에만 신경 쓸수 있도록해 생상선을 높일 수 있음
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0e61bf23-141e-49df-899f-a214be21c3ac/Untitled.png)
+![moya](https://user-images.githubusercontent.com/35060252/235691362-47f2236d-3f24-45dd-8fe9-07588982b2b3.png)
 
 - 기존 구조의 문제점으로 크게 3가지를 제시하고 있음
     - Makes it hard to write new apps (“where do I begin?”)
@@ -60,7 +62,7 @@
 
 ### 사용법
 
-- E**num을 통해 API 목록 작성**
+- **Enum을 통해 API 목록 작성**
     
     ```swift
     enum UserAPI {
