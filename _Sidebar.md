@@ -4,6 +4,7 @@
 
 - [Commit Convention](https://github.com/depromeet/street-drop-iOS/wiki/Commit-Convention)
 - [Code Convention](https://github.com/depromeet/street-drop-iOS/wiki/Code-Convention)
+- [Branch strategy](https://github.com/depromeet/street-drop-iOS/wiki/Branch-strategy)
 
 # ✍🏻 Study
 - ~23.5.2) 네트워크 Endpoint 분석, Moya 네트워크 레이어 분석, Moya 네트워크 레이어 구현
