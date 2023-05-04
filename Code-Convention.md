@@ -60,28 +60,28 @@
 - 함수 정의가 최대 길이를 초과하는 경우에는 아래와 같이 줄바꿈합니다.
     ```swift
     func collectionView(
-    _ collectionView: UICollectionView,
-      cellForItemAt indexPath: IndexPath
+        _ collectionView: UICollectionView,
+        cellForItemAt indexPath: IndexPath
     ) -> UICollectionViewCell {
-      // doSomething()
+        // doSomething()
     }
     
     func animationController(
-      forPresented presented: UIViewController,
-      presenting: UIViewController,
-      source: UIViewController
+        forPresented presented: UIViewController,
+        presenting: UIViewController,
+        source: UIViewController
     ) -> UIViewControllerAnimatedTransitioning? {
-      // doSomething()
+        // doSomething()
     }
     ```
     
 - 함수를 호출하는 코드가 최대 길이를 초과하는 경우에는 파라미터 이름을 기준으로 줄바꿈합니다.
     ```swift    
     let actionSheet = UIActionSheet(
-      title: "정말 계정을 삭제하실 건가요?",
-      delegate: self,
-      cancelButtonTitle: "취소",
-      destructiveButtonTitle: "삭제해주세요"
+        title: "정말 계정을 삭제하실 건가요?",
+        delegate: self,
+        cancelButtonTitle: "취소",
+        destructiveButtonTitle: "삭제해주세요"
     )
     ```
     
@@ -89,13 +89,13 @@
     
     ```swift
     UIView.animate(
-      withDuration: 0.25,
-      animations: {
-        // doSomething()
-      },
-      completion: { finished in
-        // doSomething()
-      }
+        withDuration: 0.25,
+        animations: {
+          // doSomething()
+        },
+        completion: { finished in
+          // doSomething()
+        }
     )
     ```
     
@@ -104,8 +104,8 @@
     ```swift
     if let user = self.veryLongFunctionNameWhichReturnsOptionalUser(),
        let name = user.veryLongFunctionNameWhichReturnsOptionalName(),
-      user.gender == .female {
-      // ...
+        user.gender == .female {
+        // ...
     }
     ```
     
@@ -116,7 +116,7 @@
           let name = user.veryLongFunctionNameWhichReturnsOptionalName(),
           user.gender == .female
     else {
-      return
+        return
     }
     ```
     
@@ -131,13 +131,13 @@
     // MARK: Layout
     
     override func layoutSubviews() {
-      // doSomething()
+        // doSomething()
     }
     
     // MARK: Actions
     
     override func menuButtonDidTap() {
-      // doSomething()
+        // doSomething()
     }
     ```
     
@@ -168,11 +168,11 @@ import URLNavigator
     
     ```swift
     class SomeClass {
-      // class definition goes here
+        // class definition goes here
     }
     
     struct SomeStructure {
-      // structure definition goes here
+        // structure definition goes here
     }
     ```
     
@@ -180,11 +180,11 @@ import URLNavigator
     
     ```swift
     class someClass {
-      // class definition goes here
+        // class definition goes here
     }
     
     struct someStructure {
-    // structure definition goes here
+        // structure definition goes here
     }
     ```
     
@@ -215,7 +215,7 @@ import URLNavigator
     
     ```swift
     func backButtonDidTap() {
-      // ...
+        // ...
     }
     ```
     
@@ -223,11 +223,11 @@ import URLNavigator
     
     ```swift
     func back() {
-      // ...
+        // ...
     }
     
     func pressBack() {
-      // ...
+        // ...
     }
     ```
     
@@ -263,8 +263,8 @@ import URLNavigator
     
     ```swift
     enum Result {
-      case .success
-      case .failure
+        case .success
+        case .failure
     }
     ```
     
@@ -272,13 +272,13 @@ import URLNavigator
     
     ```swift
     enum Result {
-      case .Success
-      case .Failure
+        case .Success
+        case .Failure
     }
     
     enum result {
-      case .Success
-      case .Failure
+        case .Success
+        case .Failure
     }
     ```
     
@@ -293,19 +293,19 @@ import URLNavigator
     
     ```swift
     protocol SomeProtocol {
-      // protocol definition goes here
+        // protocol definition goes here
     }
     
     struct SomeStructure: SomeProtocol, AnotherProtocol {
-      // structure definition goes here
+        // structure definition goes here
     }
     
     class SomeClass: SomeSuperclass, SomeProtocol, AnotherProtocol {
-      // class definition goes here
+        // class definition goes here
     }
     
     extension UIViewController: SomeProtocol, AnotherProtocol {
-      // doSomething()
+        // doSomething()
     }
     ```
     
@@ -350,11 +350,11 @@ import URLNavigator
     
     ```swift
     protocol UserCellDelegate {
-      func didSetProfileImage()
-      func followPressed(user: User)
+        func didSetProfileImage()
+        func followPressed(user: User)
     
-      // UserCell이라는 클래스가 존재할 경우 컴파일 에러 발생
-      func UserCell(_ cell: UserCell, didTapFollowButtonWith user: User)
+        // UserCell이라는 클래스가 존재할 경우 컴파일 에러 발생
+        func UserCell(_ cell: UserCell, didTapFollowButtonWith user: User)
     }
     ```
     
@@ -383,7 +383,7 @@ import URLNavigator
     
     ```swift
     { operation, responseObject in
-      // doSomething()
+        // doSomething()
     }
     ```
     
@@ -391,7 +391,7 @@ import URLNavigator
     
     ```swift
     { (operation, responseObject) in
-      // doSomething()
+        // doSomething()
     }
     ```
     
@@ -402,7 +402,7 @@ import URLNavigator
     ```swift
     ...,
     completion: { finished in
-      // doSomething()
+        // doSomething()
     }
     ```
     
@@ -411,7 +411,7 @@ import URLNavigator
     ```swift
     ...,
     completion: { (finished: Bool) -> Void in
-      // doSomething()
+        // doSomething()
     }
     ```
     
@@ -421,7 +421,7 @@ import URLNavigator
     
     ```swift
     UIView.animate(withDuration: 0.5) {
-      // doSomething()
+        // doSomething()
     }
     ```
     
@@ -429,7 +429,7 @@ import URLNavigator
     
     ```swift
     UIView.animate(withDuration: 0.5, animations: { () -> Void in
-      // doSomething()
+        // doSomething()
     })
     ```
     
@@ -482,8 +482,8 @@ import URLNavigator
     /// 사용자 프로필을 그려주는 뷰
     class ProfileView: UIView {
     
-      /// 사용자 닉네임을 그려주는 라벨
-      var nameLabel: UILabel!
+        /// 사용자 닉네임을 그려주는 라벨
+        var nameLabel: UILabel!
     }
     ```
     
@@ -495,23 +495,23 @@ import URLNavigator
     // MARK: Init
     
     override init(frame: CGRect) {
-      // doSomething()
+        // doSomething()
     }
     
     deinit {
-      // doSomething()
+        // doSomething()
     }
     
     // MARK: Layout
     
     override func layoutSubviews() {
-      // doSomething()
+        // doSomething()
     }
     
     // MARK: Actions
     
     override func menuButtonDidTap() {
-      // doSomething()
+        // doSomething()
     }
     ```
     
@@ -523,9 +523,9 @@ import URLNavigator
     
     ```swift
     let label = UILabel().then {
-      $0.textAlignment = .center
-      $0.textColor = .black
-      $0.text = "Hello, World!"
+        $0.textAlignment = .center
+        $0.textColor = .black
+        $0.text = "Hello, World!"
     }
     ```
     
@@ -534,21 +534,21 @@ import URLNavigator
     ```swift
     final class ProfileViewController: UIViewController {
     
-      private enum Metric {
-        static let profileImageViewLeft = 10.f
-        static let profileImageViewRight = 10.f
-        static let nameLabelTopBottom = 8.f
-        static let bioLabelTop = 6.f
+        private enum Metric {
+            static let profileImageViewLeft = 10.f
+            static let profileImageViewRight = 10.f
+            static let nameLabelTopBottom = 8.f
+            static let bioLabelTop = 6.f
       }
     
       private enum Font {
-        static let nameLabel = UIFont.boldSystemFont(ofSize: 14)
-        static let bioLabel = UIFont.boldSystemFont(ofSize: 12)
+          static let nameLabel = UIFont.boldSystemFont(ofSize: 14)
+          static let bioLabel = UIFont.boldSystemFont(ofSize: 12)
       }
     
       private enum Color {
-        static let nameLabelText = 0x000000.color
-        static let bioLabelText = 0x333333.color ~ 70%
+          static let nameLabelText = 0x000000.color
+          static let bioLabelText = 0x333333.color ~ 70%
       }
     
     }
@@ -569,19 +569,19 @@ import URLNavigator
     
     ```swift
     final class MyViewController: UIViewController {
-      // ...
+        // ...
     }
     
     // MARK: - UITableViewDataSource
     
     extension MyViewController: UITableViewDataSource {
-      // ...
+        // ...
     }
     
     // MARK: - UITableViewDelegate
     
     extension MyViewController: UITableViewDelegate {
-      // ...
+        // ...
     }
     ```
     
@@ -589,7 +589,7 @@ import URLNavigator
     
     ```swift
     final class MyViewController: UIViewController, UITableViewDataSource, UITableViewDelegate {
-      // ...
+        // ...
     }
     ```
     
