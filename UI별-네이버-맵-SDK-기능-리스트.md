@@ -1,10 +1,10 @@
 # 사용자 위치 오버레이 UI
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a6740e73-ad9a-4834-b96f-97afff1a1156/Untitled.png)
+![사용자 위치 오버레이 UI](https://user-images.githubusercontent.com/35060252/236690354-47b6048f-3e11-4907-8faf-a00e97b4b3c0.png)
 
 ### 위치 오버레이 **이미지**
 
-`[icon](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29icon)` 속성을 이용해서 위치 오버레이의 아이콘을 변경할 수 있습니다. 아이콘을 지정하려면 먼저 `[NMFOverlayImage](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFOverlayImage.html)` 객체를 만들어야 합니다. `NMFOverlayImage`는 오버레이에서 사용할 수 있는 비트맵 이미지를 나타내는 클래스로, 팩토리 메서드를 이용해 에셋, `UIImage`, `NSBundle`, 뷰 등으로부터 인스턴스를 생성할 수 있습니다.
+[icon](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29icon) 속성을 이용해서 위치 오버레이의 아이콘을 변경할 수 있습니다. 아이콘을 지정하려면 먼저 [NMFOverlayImage](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFOverlayImage.html) 객체를 만들어야 합니다. `NMFOverlayImage`는 오버레이에서 사용할 수 있는 비트맵 이미지를 나타내는 클래스로, 팩토리 메서드를 이용해 에셋, `UIImage`, `NSBundle`, 뷰 등으로부터 인스턴스를 생성할 수 있습니다.
 
 다음은 위치 오버레이에 아이콘을 지정하는 예제입니다.
 
@@ -20,7 +20,7 @@ locationOverlay.icon = NMFOverlayImage(name: "location_overlay_icon")
 
 보조 아이콘은 주 아이콘의 뒤에 위치하는 추가적인 아이콘입니다. 주 아이콘과 별개로 이미지, 크기, 앵커를 지정할 수 있습니다. 보조 아이콘은 이벤트를 받지 못하므로 부가적인 정보를 표현하는 데 적합합니다.
 
-보조 아이콘의 속성명은 주 아이콘과 대부분 동일하나 `[subIcon](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29subIcon)`, `[subIconWidth](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29subIconWidth)`, `[subIconHeight](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29subIconHeight)`, `[subAnchor](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29subAnchor)`와 같이 sub로 시작합니다. `subIcon`을 `nil`로 지정하면 보조 아이콘이 나타나지 않습니다.
+보조 아이콘의 속성명은 주 아이콘과 대부분 동일하나 [subIcon](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29subIcon), [subIconWidth](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29subIconWidth), [subIconHeight](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29subIconHeight), [subAnchor](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29subAnchor)와 같이 sub로 시작합니다. `subIcon`을 `nil`로 지정하면 보조 아이콘이 나타나지 않습니다.
 
 다음은 위치 오버레이에 보조 아이콘을 지정하는 예제입니다.
 
@@ -39,7 +39,7 @@ locationOverlay.subAnchor = CGPoint(x: 0.5, y: 1)
 
 # 사용자 위치 원 반경 UI
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4afc9180-1c7d-4da9-a12a-de1911139216/Untitled.png)
+![사용자 위치 원 반경 UI](https://user-images.githubusercontent.com/35060252/236690529-7c747597-597e-46dd-9a35-3781e1319d12.png)
 
 ## **원**
 
@@ -47,7 +47,7 @@ locationOverlay.subAnchor = CGPoint(x: 0.5, y: 1)
 
 ### 원 **크기**
 
-`[circleRadius](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29circleRadius)` 속성을 사용하면 원의 반경을 지정할 수 있습니다. 반경을 `0`으로 지정하면 원이 나타나지 않습니다. 반경의 단위는 pt이므로, 위치 정확도와 같은 정보를 표현하고자 할 때는 지리적인 크기를 나타내는 오버레이인 `[NMFCircleOverlay](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFCircleOverlay.html)`를 사용해야 합니다.
+[circleRadius](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29circleRadius) 속성을 사용하면 원의 반경을 지정할 수 있습니다. 반경을 `0`으로 지정하면 원이 나타나지 않습니다. 반경의 단위는 pt이므로, 위치 정확도와 같은 정보를 표현하고자 할 때는 지리적인 크기를 나타내는 오버레이인 [NMFCircleOverlay](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFCircleOverlay.html)를 사용해야 합니다.
 
 다음은 위치 오버레이의 원 반지름을 50pt로 지정하는 예제입니다.
 
@@ -61,7 +61,7 @@ locationOverlay.circleRadius = 50
 
 ### 원 **색상**
 
-`[circleColor](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29circleColor)` 속성을 지정하면 원의 색상을 변경할 수 있습니다.
+[circleColor](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29circleColor) 속성을 지정하면 원의 색상을 변경할 수 있습니다.
 
 다음은 위치 오버레이의 원 색상을 파란색으로 지정하는 예제입니다.
 
@@ -75,7 +75,7 @@ locationOverlay.circleColor = UIColor.blue
 
 ### 원 **테두리**
 
-`[circleOutlineWidth](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29circleOutlineWidth)` 속성을 사용하면 원의 테두리 두께를 지정할 수 있습니다. 두께를 `0`으로 지정하면 테두리가 나타나지 않습니다.
+[circleOutlineWidth](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29circleOutlineWidth) 속성을 사용하면 원의 테두리 두께를 지정할 수 있습니다. 두께를 `0`으로 지정하면 테두리가 나타나지 않습니다.
 
 다음은 위치 오버레이의 원 테두리 두께를 10pt로 지정하는 예제입니다.
 
@@ -89,7 +89,7 @@ locationOverlay.circleOutlineWidth = 10
 
 ### 원 **테두리 색상**
 
-`[circleOutlineColor](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29circleOutlineColor)` 속성을 이용해서 원의 테두리 색상을 지정할 수 있습니다.
+[circleOutlineColor](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFLocationOverlay.html#/c%3Aobjc%28cs%29NMFLocationOverlay%28py%29circleOutlineColor) 속성을 이용해서 원의 테두리 색상을 지정할 수 있습니다.
 
 다음은 위치 오버레이의 원 테두리 색상을 녹색으로 지정하는 예제입니다.
 
@@ -105,11 +105,12 @@ locationOverlay.CircleOutlineColor = UIColor.green
 
 # **드랍된** 음악 마커
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b9d5cca0-476f-49a7-ab99-e7697240cc69/Untitled.png)
+![드랍된 음악 마커1](https://user-images.githubusercontent.com/35060252/236690556-de15bf95-e011-430a-a120-97e5ae55a0b6.png)
+![드랍된 음악 마커2](https://user-images.githubusercontent.com/35060252/236690560-c39daf00-7ea7-4745-a4d0-8539375512c5.png)
 
 ### 마커 **이미지**
 
-`[iconImage](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFMarker.html#/c%3Aobjc%28cs%29NMFMarker%28py%29iconImage)` 속성을 지정해 아이콘을 변경할 수 있습니다. 아이콘을 지정하려면 먼저 `[NMFOverlayImage](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFOverlayImage.html)` 객체를 만들어야 합니다. `NMFOverlayImage`는 오버레이에서 사용할 수 있는 비트맵 이미지를 나타내는 클래스로, 팩토리 메서드를 이용해 에셋, `UIImage`, 뷰 등으로부터 인스턴스를 생성할 수 있습니다.
+[iconImage](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFMarker.html#/c%3Aobjc%28cs%29NMFMarker%28py%29iconImage) 속성을 지정해 아이콘을 변경할 수 있습니다. 아이콘을 지정하려면 먼저 [NMFOverlayImage](https://navermaps.github.io/ios-map-sdk/reference/Classes/NMFOverlayImage.html) 객체를 만들어야 합니다. `NMFOverlayImage`는 오버레이에서 사용할 수 있는 비트맵 이미지를 나타내는 클래스로, 팩토리 메서드를 이용해 에셋, `UIImage`, 뷰 등으로부터 인스턴스를 생성할 수 있습니다.
 
 다음은 마커에 아이콘을 지정하는 예제입니다.
 
