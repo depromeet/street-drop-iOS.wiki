@@ -31,6 +31,7 @@ ex2)
 | 👷 | build | CI 빌드 시스템을 추가하거나 업데이트 |
 | 📦️ | package | 컴파일된 파일 또는 패키지를 추가, 업데이트 |
 | 🛠  | chore | 이 외 Code 변경 없는 셋팅관련 (허드렛일..) |
+| 🩹 | merge Solve | Merge중 발생한 문제 해결  |
 
 ## 2️⃣ Subject
 
